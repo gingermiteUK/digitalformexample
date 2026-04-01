@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<!-- saved from url=(0091)https://app.analystassist.com/forms/preview/242?userId=5f6c8097-b41c-4e6a-b2e7-40be5de53989 -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+ <!--<base href="/">--><base href=".">
+ <link rel="stylesheet" href="./242_files/bootstrap.min.46ein0sx1k.css">
+ <link rel="stylesheet" href="./242_files/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+ <link rel="stylesheet" href="./242_files/formio.full.min.ffocgpufub.css">
+ 
+ <link rel="stylesheet" href="./242_files/app.mr26jejwgi.css">
+ <link rel="stylesheet" href="./242_files/AnalystAssist.1iryflet5w.styles.css">
+ <link href="./242_files/css" rel="stylesheet">
+ <link href="./242_files/MudBlazor.min.o2b68hjqqd.css" rel="stylesheet">
+ <link href="./242_files/bootstrap5.ngod03bhk6.css" rel="stylesheet">
+ <link rel="stylesheet" href="./242_files/formio-overrides.92q62orxmr.css">
+ 
+ <script type="importmap">{
+  "imports": {
+    "./_content/MudBlazor/MudBlazor.min.js": "./_content/MudBlazor/MudBlazor.min.8dleymzaev.js",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-checkbox.min.js": "./_content/Syncfusion.Blazor.Buttons/scripts/sf-checkbox.min.wa50a8ji5n.js",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-floating-action-button.min.js": "./_content/Syncfusion.Blazor.Buttons/scripts/sf-floating-action-button.min.ax9os52zhy.js",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-speeddial.min.js": "./_content/Syncfusion.Blazor.Buttons/scripts/sf-speeddial.min.flofjn4iry.js",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-switch.min.js": "./_content/Syncfusion.Blazor.Buttons/scripts/sf-switch.min.u14lr7a5g2.js",
+    "./_content/Syncfusion.Blazor.Charts/scripts/sf-accumulation-chart.min.js": "./_content/Syncfusion.Blazor.Charts/scripts/sf-accumulation-chart.min.mthahgdfqt.js",
+    "./_content/Syncfusion.Blazor.Charts/scripts/sf-chart.min.js": "./_content/Syncfusion.Blazor.Charts/scripts/sf-chart.min.8ovxpao1de.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/popup.min.js": "./_content/Syncfusion.Blazor.Core/scripts/popup.min.vv44e2kae5.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/popupsbase.min.js": "./_content/Syncfusion.Blazor.Core/scripts/popupsbase.min.0bt52ouhls.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/sf-svg-export.min.js": "./_content/Syncfusion.Blazor.Core/scripts/sf-svg-export.min.6mck4y0l01.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/sf-utils.js": "./_content/Syncfusion.Blazor.Core/scripts/sf-utils.l13mrfrp9g.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/svgbase.min.js": "./_content/Syncfusion.Blazor.Core/scripts/svgbase.min.awipbyccqt.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor-base.min.js": "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor-base.min.ndroxt99ae.js",
+    "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.js": "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.ojvxcju6f1.js",
+    "./_content/Syncfusion.Blazor.Data/scripts/data.min.js": "./_content/Syncfusion.Blazor.Data/scripts/data.min.l686t0ch27.js",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-dropdownlist.min.js": "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-dropdownlist.min.pdgigwdc8q.js",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-listbox.min.js": "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-listbox.min.g1vq00pfq3.js",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-mention.min.js": "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-mention.min.xbosdfpskk.js",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-multiselect.min.js": "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-multiselect.min.5v1z0w1jpe.js",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sortable.min.js": "./_content/Syncfusion.Blazor.DropDowns/scripts/sortable.min.t7iwicvs8e.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-colorpicker.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-colorpicker.min.3jbuwfavcm.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-maskedtextbox.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-maskedtextbox.min.xp7xq39v3w.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-numerictextbox.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-numerictextbox.min.29bv326gax.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-otp-input.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-otp-input.min.vbg2d7rfes.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-rating.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-rating.min.3qnetyvqyl.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-signature.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-signature.min.biaaj6ajas.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-slider.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-slider.min.yc5d8fgiw7.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-speechtotext.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-speechtotext.min.88fqurknb5.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textarea.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textarea.min.xganr784wk.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textbox.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textbox.min.7fe5ofj4e9.js",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-uploader.min.js": "./_content/Syncfusion.Blazor.Inputs/scripts/sf-uploader.min.g5u60qpdp1.js",
+    "./_content/Syncfusion.Blazor.Lists/scripts/sf-listview.min.js": "./_content/Syncfusion.Blazor.Lists/scripts/sf-listview.min.f0u9mwmo0i.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/navigationsbase.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/navigationsbase.min.w2as9duwjo.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-accordion.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-accordion.min.xbkctoet8s.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-breadcrumb.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-breadcrumb.min.2i0rp9bm7l.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-carousel.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-carousel.min.7hmgpoyej2.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-contextmenu.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-contextmenu.min.zes0srgrcr.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-dropdowntree.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-dropdowntree.min.esaytpon4u.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-menu.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-menu.min.6yekyy417g.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-pager.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-pager.min.5ll1zj4ffl.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-sidebar.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-sidebar.min.qve30k5oyx.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-stepper.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-stepper.min.nup7f7lr1c.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-tab.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-tab.min.rgzjj83hyg.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-toolbar.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-toolbar.min.04om9up6gb.js",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-treeview.min.js": "./_content/Syncfusion.Blazor.Navigations/scripts/sf-treeview.min.f6pj1ilsei.js",
+    "./_content/Syncfusion.Blazor.Notifications/scripts/sf-toast.min.js": "./_content/Syncfusion.Blazor.Notifications/scripts/sf-toast.min.hppdisdyfc.js",
+    "./_content/Syncfusion.Blazor.Popups/scripts/sf-dialog.min.js": "./_content/Syncfusion.Blazor.Popups/scripts/sf-dialog.min.d5copc4cnq.js",
+    "./_content/Syncfusion.Blazor.Popups/scripts/sf-tooltip.min.js": "./_content/Syncfusion.Blazor.Popups/scripts/sf-tooltip.min.4wucr5n6je.js",
+    "./_content/Syncfusion.Blazor.RichTextEditor/scripts/sf-richtexteditor.min.js": "./_content/Syncfusion.Blazor.RichTextEditor/scripts/sf-richtexteditor.min.9ygxsxqbgu.js",
+    "./_content/Syncfusion.Blazor.Spinner/scripts/sf-spinner.min.js": "./_content/Syncfusion.Blazor.Spinner/scripts/sf-spinner.min.7yy1m9mx5h.js",
+    "./_content/Syncfusion.Blazor.Spinner/scripts/spinner.min.js": "./_content/Syncfusion.Blazor.Spinner/scripts/spinner.min.17gkvtlem3.js",
+    "./_content/Syncfusion.Blazor.SplitButtons/scripts/sf-drop-down-button.min.js": "./_content/Syncfusion.Blazor.SplitButtons/scripts/sf-drop-down-button.min.ixwugyfcsn.js",
+    "./_content/Syncfusion.Blazor.SplitButtons/scripts/splitbuttonsbase.min.js": "./_content/Syncfusion.Blazor.SplitButtons/scripts/splitbuttonsbase.min.3uo3kmzvtr.js",
+    "./_framework/blazor.server.js": "./_framework/blazor.server.2tj1sjhksk.js",
+    "./_framework/blazor.web.js": "./_framework/blazor.web.b9228eflpl.js",
+    "./app.js": "./app.6e2fk2ae1o.js",
+    "./js/blazor-reconnect.js": "./js/blazor-reconnect.kcw6v7f4c6.js",
+    "./js/clickAway.js": "./js/clickAway.33zfs0amdg.js",
+    "./js/device-gate.js": "./js/device-gate.6poa88pmnk.js",
+    "./js/editor-helpers.js": "./js/editor-helpers.l9u3xqpnt1.js",
+    "./js/fieldtags.js": "./js/fieldtags.foa88pec0b.js",
+    "./js/inputfile-guard.js": "./js/inputfile-guard.u4kv0ikvmg.js",
+    "./js/pdfjs-viewer.js": "./js/pdfjs-viewer.527iob0bwi.js",
+    "./js/site.js": "./js/site.zdp3mu520z.js",
+    "./js/speech-server.js": "./js/speech-server.khyzovvqz7.js",
+    "./js/webcam.js": "./js/webcam.yfq9tf6mpm.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.js": "./lib/bootstrap/dist/js/bootstrap.bundle.6cfz1n2cew.js",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.js": "./lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.js": "./lib/bootstrap/dist/js/bootstrap.esm.min.jj8uyg4cgr.js",
+    "./lib/bootstrap/dist/js/bootstrap.esm.js": "./lib/bootstrap/dist/js/bootstrap.esm.vr1egmr9el.js",
+    "./lib/formio/formio.full.min.js": "./lib/formio/formio.full.min.y82g3110j1.js",
+    "./lib/signalr/signalr.min.js": "./lib/signalr/signalr.min.cmd91453dl.js"
+  },
+  "integrity": {
+    "./_content/MudBlazor/MudBlazor.min.8dleymzaev.js": "sha256-VHJcGholtUHNobadpTrhyE/VCi90X4p12vYD83bzI04=",
+    "./_content/MudBlazor/MudBlazor.min.js": "sha256-VHJcGholtUHNobadpTrhyE/VCi90X4p12vYD83bzI04=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-checkbox.min.js": "sha256-2DT1di9xB08xHICdd9yGyzVXlPu+ZDLIe+wu+KkrqhI=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-checkbox.min.wa50a8ji5n.js": "sha256-2DT1di9xB08xHICdd9yGyzVXlPu+ZDLIe+wu+KkrqhI=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-floating-action-button.min.ax9os52zhy.js": "sha256-wgdy/vMLDXCED72aK32w8GZv+CieSxnVcDYKhsA0zBA=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-floating-action-button.min.js": "sha256-wgdy/vMLDXCED72aK32w8GZv+CieSxnVcDYKhsA0zBA=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-speeddial.min.flofjn4iry.js": "sha256-vWa5nsPhcRm3hEb/FIApo6tn6njwEzEgfPTooSdZAXc=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-speeddial.min.js": "sha256-vWa5nsPhcRm3hEb/FIApo6tn6njwEzEgfPTooSdZAXc=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-switch.min.js": "sha256-PqFMWbQkH82+mrAtHB/Q5WGVr4dSygOc3P30hl1MvFE=",
+    "./_content/Syncfusion.Blazor.Buttons/scripts/sf-switch.min.u14lr7a5g2.js": "sha256-PqFMWbQkH82+mrAtHB/Q5WGVr4dSygOc3P30hl1MvFE=",
+    "./_content/Syncfusion.Blazor.Charts/scripts/sf-accumulation-chart.min.js": "sha256-uvlsuAW3uRMNEa8YSt9rSLfNHBgx8t4JK470Fi1Qvi0=",
+    "./_content/Syncfusion.Blazor.Charts/scripts/sf-accumulation-chart.min.mthahgdfqt.js": "sha256-uvlsuAW3uRMNEa8YSt9rSLfNHBgx8t4JK470Fi1Qvi0=",
+    "./_content/Syncfusion.Blazor.Charts/scripts/sf-chart.min.8ovxpao1de.js": "sha256-mP/vOsc0EFcJoykGYHw1QfacXg79b07pMbcQLX0gA1M=",
+    "./_content/Syncfusion.Blazor.Charts/scripts/sf-chart.min.js": "sha256-mP/vOsc0EFcJoykGYHw1QfacXg79b07pMbcQLX0gA1M=",
+    "./_content/Syncfusion.Blazor.Core/scripts/popup.min.js": "sha256-RTgDhPMHAB/44pJbpmd4MkZinsQTmQS/KPsYwfgEtB4=",
+    "./_content/Syncfusion.Blazor.Core/scripts/popup.min.vv44e2kae5.js": "sha256-RTgDhPMHAB/44pJbpmd4MkZinsQTmQS/KPsYwfgEtB4=",
+    "./_content/Syncfusion.Blazor.Core/scripts/popupsbase.min.0bt52ouhls.js": "sha256-nOVR3fmVtCtyy0WFdbn92m2wJHF3T6o4IDv+MGcJDsU=",
+    "./_content/Syncfusion.Blazor.Core/scripts/popupsbase.min.js": "sha256-nOVR3fmVtCtyy0WFdbn92m2wJHF3T6o4IDv+MGcJDsU=",
+    "./_content/Syncfusion.Blazor.Core/scripts/sf-svg-export.min.6mck4y0l01.js": "sha256-3gguRhEZcyFPJJDihqMklMgtioEAwfidC9jI0UB2g5M=",
+    "./_content/Syncfusion.Blazor.Core/scripts/sf-svg-export.min.js": "sha256-3gguRhEZcyFPJJDihqMklMgtioEAwfidC9jI0UB2g5M=",
+    "./_content/Syncfusion.Blazor.Core/scripts/sf-utils.js": "sha256-6T+H88+sSG0RNVeFlJIie8gfBfw0HH1Kw2mbyUwrtr4=",
+    "./_content/Syncfusion.Blazor.Core/scripts/sf-utils.l13mrfrp9g.js": "sha256-6T+H88+sSG0RNVeFlJIie8gfBfw0HH1Kw2mbyUwrtr4=",
+    "./_content/Syncfusion.Blazor.Core/scripts/svgbase.min.awipbyccqt.js": "sha256-6p4jtpBtqOcVbWZrFtPsZtQpmxx9h+xme8ZoOUFzn6g=",
+    "./_content/Syncfusion.Blazor.Core/scripts/svgbase.min.js": "sha256-6p4jtpBtqOcVbWZrFtPsZtQpmxx9h+xme8ZoOUFzn6g=",
+    "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor-base.min.js": "sha256-m8W9W1Tr3oJVuFJdeQgZooKqRiPWQK2/VHx9ZfGwrXo=",
+    "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor-base.min.ndroxt99ae.js": "sha256-m8W9W1Tr3oJVuFJdeQgZooKqRiPWQK2/VHx9ZfGwrXo=",
+    "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.js": "sha256-DMrt6f788H+dblmmy/O39lixotOA14PwMYpjWtLpqB4=",
+    "./_content/Syncfusion.Blazor.Core/scripts/syncfusion-blazor.min.ojvxcju6f1.js": "sha256-DMrt6f788H+dblmmy/O39lixotOA14PwMYpjWtLpqB4=",
+    "./_content/Syncfusion.Blazor.Data/scripts/data.min.js": "sha256-7asQ11RqGRtDm4J11Qg0BH5hrYb/OTo1lh7EJXJcO+E=",
+    "./_content/Syncfusion.Blazor.Data/scripts/data.min.l686t0ch27.js": "sha256-7asQ11RqGRtDm4J11Qg0BH5hrYb/OTo1lh7EJXJcO+E=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-dropdownlist.min.js": "sha256-bYPKMVnDnlNrSdtca/RPjz6g47HVJw5HkBRHDZIgsPQ=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-dropdownlist.min.pdgigwdc8q.js": "sha256-bYPKMVnDnlNrSdtca/RPjz6g47HVJw5HkBRHDZIgsPQ=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-listbox.min.g1vq00pfq3.js": "sha256-XJD42UaJQ8W7Z/K6dxTflARO2cNbIUGA0qTj+5voZHc=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-listbox.min.js": "sha256-XJD42UaJQ8W7Z/K6dxTflARO2cNbIUGA0qTj+5voZHc=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-mention.min.js": "sha256-0zyTFj87Tmug+2SeYsRhv4vC56XGgiTf7zutwY/7mB8=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-mention.min.xbosdfpskk.js": "sha256-0zyTFj87Tmug+2SeYsRhv4vC56XGgiTf7zutwY/7mB8=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-multiselect.min.5v1z0w1jpe.js": "sha256-MUR81V4U+clzRpsh6iH/OYKFl1gcN5r/QuuReuaV7HE=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sf-multiselect.min.js": "sha256-MUR81V4U+clzRpsh6iH/OYKFl1gcN5r/QuuReuaV7HE=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sortable.min.js": "sha256-ORameLikE6Y07CkI4/HsaB0uETlv0Bq8ptgnZzi0YWM=",
+    "./_content/Syncfusion.Blazor.DropDowns/scripts/sortable.min.t7iwicvs8e.js": "sha256-ORameLikE6Y07CkI4/HsaB0uETlv0Bq8ptgnZzi0YWM=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-colorpicker.min.3jbuwfavcm.js": "sha256-IU6SFntxfqHJCRsEFJxDneJFjGAidIcPsx8NL291E40=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-colorpicker.min.js": "sha256-IU6SFntxfqHJCRsEFJxDneJFjGAidIcPsx8NL291E40=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-maskedtextbox.min.js": "sha256-q8QpeRb1xYy/2u7Yf2SQE7n8BungSOZL1YrK3UJ+MiU=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-maskedtextbox.min.xp7xq39v3w.js": "sha256-q8QpeRb1xYy/2u7Yf2SQE7n8BungSOZL1YrK3UJ+MiU=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-numerictextbox.min.29bv326gax.js": "sha256-SiqbdzJQgY+MhFol6mIErsGi6QSmNHKQ+1mMPnctfmA=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-numerictextbox.min.js": "sha256-SiqbdzJQgY+MhFol6mIErsGi6QSmNHKQ+1mMPnctfmA=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-otp-input.min.js": "sha256-1Sdsc718oK7JhRIEG71u3y3/cG6zZqz0QnDwn0z+5ls=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-otp-input.min.vbg2d7rfes.js": "sha256-1Sdsc718oK7JhRIEG71u3y3/cG6zZqz0QnDwn0z+5ls=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-rating.min.3qnetyvqyl.js": "sha256-m+Tmi/cbBh9Q9v4Acy9409S4grSCh2P+q27EaHcBsVI=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-rating.min.js": "sha256-m+Tmi/cbBh9Q9v4Acy9409S4grSCh2P+q27EaHcBsVI=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-signature.min.biaaj6ajas.js": "sha256-s35d9HNwcixhNDMJRhdooNfMgkEJZtZPVOg06gKOUHg=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-signature.min.js": "sha256-s35d9HNwcixhNDMJRhdooNfMgkEJZtZPVOg06gKOUHg=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-slider.min.js": "sha256-YoADgKuhF/9CUI1+rJ6Gog1rGt5gCyiSM9KzJi0v3eY=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-slider.min.yc5d8fgiw7.js": "sha256-YoADgKuhF/9CUI1+rJ6Gog1rGt5gCyiSM9KzJi0v3eY=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-speechtotext.min.88fqurknb5.js": "sha256-aAbJKGnOyeG9/xJmUwa1td9VOdRUw0KysK+fXGtA8pA=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-speechtotext.min.js": "sha256-aAbJKGnOyeG9/xJmUwa1td9VOdRUw0KysK+fXGtA8pA=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textarea.min.js": "sha256-P3QPmp2jtFSz9QVzll8fl4fUIsVf1h9INuQ03dwlewM=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textarea.min.xganr784wk.js": "sha256-P3QPmp2jtFSz9QVzll8fl4fUIsVf1h9INuQ03dwlewM=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textbox.min.7fe5ofj4e9.js": "sha256-Q7zztqN/RnBtDzYCcLC3eNL2Rh3LpWcUU/JqF/J6Yeo=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-textbox.min.js": "sha256-Q7zztqN/RnBtDzYCcLC3eNL2Rh3LpWcUU/JqF/J6Yeo=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-uploader.min.g5u60qpdp1.js": "sha256-JFbI4HylFDs1WtRrrBgcuPFvmzfEFH9JK2I6oBAv56A=",
+    "./_content/Syncfusion.Blazor.Inputs/scripts/sf-uploader.min.js": "sha256-JFbI4HylFDs1WtRrrBgcuPFvmzfEFH9JK2I6oBAv56A=",
+    "./_content/Syncfusion.Blazor.Lists/scripts/sf-listview.min.f0u9mwmo0i.js": "sha256-L7Y4crD4MaUZAnvrYg+yWywq04WzM4frEawdypt4ITo=",
+    "./_content/Syncfusion.Blazor.Lists/scripts/sf-listview.min.js": "sha256-L7Y4crD4MaUZAnvrYg+yWywq04WzM4frEawdypt4ITo=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/navigationsbase.min.js": "sha256-CP8TFqy5oaQkW7hhEvdFhu1ggI3Xd4jOTS94ozrnhpM=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/navigationsbase.min.w2as9duwjo.js": "sha256-CP8TFqy5oaQkW7hhEvdFhu1ggI3Xd4jOTS94ozrnhpM=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-accordion.min.js": "sha256-7a4XMk7pehMhEBmOkcldp5vRVSuLjQ2hXCvCUjMGIZk=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-accordion.min.xbkctoet8s.js": "sha256-7a4XMk7pehMhEBmOkcldp5vRVSuLjQ2hXCvCUjMGIZk=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-breadcrumb.min.2i0rp9bm7l.js": "sha256-theSq37oEy+OEwMVyYGSmo8p8aJkA27zuxSbR5e2lHs=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-breadcrumb.min.js": "sha256-theSq37oEy+OEwMVyYGSmo8p8aJkA27zuxSbR5e2lHs=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-carousel.min.7hmgpoyej2.js": "sha256-y45++kefCz1S+9xtmLU7k/Yrcq1yFp1YEqtAO6UcxP0=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-carousel.min.js": "sha256-y45++kefCz1S+9xtmLU7k/Yrcq1yFp1YEqtAO6UcxP0=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-contextmenu.min.js": "sha256-Jch4aOq0eLXj+nYkZqZXirORoo0VEZLnG+Yw0EpMtZQ=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-contextmenu.min.zes0srgrcr.js": "sha256-Jch4aOq0eLXj+nYkZqZXirORoo0VEZLnG+Yw0EpMtZQ=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-dropdowntree.min.esaytpon4u.js": "sha256-4hPJej9fhFWRf1N7jEGg9W3yJTjfB+8QTfV4iUh8kAk=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-dropdowntree.min.js": "sha256-4hPJej9fhFWRf1N7jEGg9W3yJTjfB+8QTfV4iUh8kAk=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-menu.min.6yekyy417g.js": "sha256-Us1eLHrA0Q+1ZyNP7gtUyD9GTwch9dUJxxDbLV51Axk=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-menu.min.js": "sha256-Us1eLHrA0Q+1ZyNP7gtUyD9GTwch9dUJxxDbLV51Axk=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-pager.min.5ll1zj4ffl.js": "sha256-d62e/qb/Dyj9irUEQzjBhAQ0PyBzcDuHHtTYsB4hrfo=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-pager.min.js": "sha256-d62e/qb/Dyj9irUEQzjBhAQ0PyBzcDuHHtTYsB4hrfo=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-sidebar.min.js": "sha256-Fo5+Gjm67id7cJFkX+NWwbU5TBg26gftwGq8OEP7Yq0=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-sidebar.min.qve30k5oyx.js": "sha256-Fo5+Gjm67id7cJFkX+NWwbU5TBg26gftwGq8OEP7Yq0=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-stepper.min.js": "sha256-YYbBDZCXQRj/A2pUDIZns4klZWb0102am1tPDHWCvM8=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-stepper.min.nup7f7lr1c.js": "sha256-YYbBDZCXQRj/A2pUDIZns4klZWb0102am1tPDHWCvM8=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-tab.min.js": "sha256-tULkSG9j8eDDFk9Dlq/FEwYGRLIstOiEcnY16Z4bDCA=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-tab.min.rgzjj83hyg.js": "sha256-tULkSG9j8eDDFk9Dlq/FEwYGRLIstOiEcnY16Z4bDCA=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-toolbar.min.04om9up6gb.js": "sha256-kBSQgq854Ko6bmA1xEUP1IDFh/FSmO6dpKLs3/uvkAQ=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-toolbar.min.js": "sha256-kBSQgq854Ko6bmA1xEUP1IDFh/FSmO6dpKLs3/uvkAQ=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-treeview.min.f6pj1ilsei.js": "sha256-yYCXFXn3N/iGR91IawsZcwAmOG/ahnhGjbzhMuwwmsA=",
+    "./_content/Syncfusion.Blazor.Navigations/scripts/sf-treeview.min.js": "sha256-yYCXFXn3N/iGR91IawsZcwAmOG/ahnhGjbzhMuwwmsA=",
+    "./_content/Syncfusion.Blazor.Notifications/scripts/sf-toast.min.hppdisdyfc.js": "sha256-ZVVIgwSfI/sr/iA4M251EsH9j4yoLA42hJ8Y44vGT9k=",
+    "./_content/Syncfusion.Blazor.Notifications/scripts/sf-toast.min.js": "sha256-ZVVIgwSfI/sr/iA4M251EsH9j4yoLA42hJ8Y44vGT9k=",
+    "./_content/Syncfusion.Blazor.Popups/scripts/sf-dialog.min.d5copc4cnq.js": "sha256-gfx3XFde86o/Qk126JSfbBxfOwlVOQ/MszGzco4pSe4=",
+    "./_content/Syncfusion.Blazor.Popups/scripts/sf-dialog.min.js": "sha256-gfx3XFde86o/Qk126JSfbBxfOwlVOQ/MszGzco4pSe4=",
+    "./_content/Syncfusion.Blazor.Popups/scripts/sf-tooltip.min.4wucr5n6je.js": "sha256-ZEb9oaPwgHkZXTquE6NX17FrL2ngzv+IYvRktRH98dY=",
+    "./_content/Syncfusion.Blazor.Popups/scripts/sf-tooltip.min.js": "sha256-ZEb9oaPwgHkZXTquE6NX17FrL2ngzv+IYvRktRH98dY=",
+    "./_content/Syncfusion.Blazor.RichTextEditor/scripts/sf-richtexteditor.min.9ygxsxqbgu.js": "sha256-EfRwwvMFPnMoHWyhdF7M/qFoHYcViXXRBA20ZiKnR9E=",
+    "./_content/Syncfusion.Blazor.RichTextEditor/scripts/sf-richtexteditor.min.js": "sha256-EfRwwvMFPnMoHWyhdF7M/qFoHYcViXXRBA20ZiKnR9E=",
+    "./_content/Syncfusion.Blazor.Spinner/scripts/sf-spinner.min.7yy1m9mx5h.js": "sha256-L6F/oa70UiUzYv18MIcLnOurRpVkRoh108SOW2rahZc=",
+    "./_content/Syncfusion.Blazor.Spinner/scripts/sf-spinner.min.js": "sha256-L6F/oa70UiUzYv18MIcLnOurRpVkRoh108SOW2rahZc=",
+    "./_content/Syncfusion.Blazor.Spinner/scripts/spinner.min.17gkvtlem3.js": "sha256-/XFDHB5kVSY6nls67LFBuR0JENnkzMUNxzObb+h+25g=",
+    "./_content/Syncfusion.Blazor.Spinner/scripts/spinner.min.js": "sha256-/XFDHB5kVSY6nls67LFBuR0JENnkzMUNxzObb+h+25g=",
+    "./_content/Syncfusion.Blazor.SplitButtons/scripts/sf-drop-down-button.min.ixwugyfcsn.js": "sha256-NspO/9IxccloN2IvbtpQkkEg3XS7tdidMHrNPPVVuII=",
+    "./_content/Syncfusion.Blazor.SplitButtons/scripts/sf-drop-down-button.min.js": "sha256-NspO/9IxccloN2IvbtpQkkEg3XS7tdidMHrNPPVVuII=",
+    "./_content/Syncfusion.Blazor.SplitButtons/scripts/splitbuttonsbase.min.3uo3kmzvtr.js": "sha256-hcMgW1HxoOCAS4yRCQa8hx4KaLpoygBPQtZe93vixO4=",
+    "./_content/Syncfusion.Blazor.SplitButtons/scripts/splitbuttonsbase.min.js": "sha256-hcMgW1HxoOCAS4yRCQa8hx4KaLpoygBPQtZe93vixO4=",
+    "./_framework/blazor.server.2tj1sjhksk.js": "sha256-eg0OnUsgnYSMB4bGEC2eWKHVZZYf6Psyru2+slCqElY=",
+    "./_framework/blazor.server.js": "sha256-eg0OnUsgnYSMB4bGEC2eWKHVZZYf6Psyru2+slCqElY=",
+    "./_framework/blazor.web.b9228eflpl.js": "sha256-EVhyOk3pqPbkypEpHXvWs/DrqujSmP7XEC3pnVHJMUU=",
+    "./_framework/blazor.web.js": "sha256-EVhyOk3pqPbkypEpHXvWs/DrqujSmP7XEC3pnVHJMUU=",
+    "./app.6e2fk2ae1o.js": "sha256-3rVPe5A37fAYJFGXfM4i8Dq5R8c3o6HgkeJwth0I5j0=",
+    "./app.js": "sha256-3rVPe5A37fAYJFGXfM4i8Dq5R8c3o6HgkeJwth0I5j0=",
+    "./js/blazor-reconnect.js": "sha256-vCtXHzB0IPvlCExD4N7lqttTUNWA3be9mVz2+HUScDI=",
+    "./js/blazor-reconnect.kcw6v7f4c6.js": "sha256-vCtXHzB0IPvlCExD4N7lqttTUNWA3be9mVz2+HUScDI=",
+    "./js/clickAway.33zfs0amdg.js": "sha256-XxuGnLlPazNIMLXo8CesMd6QmLO4YicG5iV0JrmmGrs=",
+    "./js/clickAway.js": "sha256-XxuGnLlPazNIMLXo8CesMd6QmLO4YicG5iV0JrmmGrs=",
+    "./js/device-gate.6poa88pmnk.js": "sha256-itNiACgEdjZL91JbyoXUaZFWMghQ0sWsUnwRAeNVOGE=",
+    "./js/device-gate.js": "sha256-itNiACgEdjZL91JbyoXUaZFWMghQ0sWsUnwRAeNVOGE=",
+    "./js/editor-helpers.js": "sha256-+XS2JK3VeZsPb7VbW1IzboGnHtGCHNpqz3Hy1zMMbI4=",
+    "./js/editor-helpers.l9u3xqpnt1.js": "sha256-+XS2JK3VeZsPb7VbW1IzboGnHtGCHNpqz3Hy1zMMbI4=",
+    "./js/fieldtags.foa88pec0b.js": "sha256-D9RGH36ySE9UmMeQFbX+85goYnFGPyTG0fNW13a/V9A=",
+    "./js/fieldtags.js": "sha256-D9RGH36ySE9UmMeQFbX+85goYnFGPyTG0fNW13a/V9A=",
+    "./js/inputfile-guard.js": "sha256-rv/SptQi3pN0Q8ySUNT2uphhy/52+y0QYTlIqTTd6Rg=",
+    "./js/inputfile-guard.u4kv0ikvmg.js": "sha256-rv/SptQi3pN0Q8ySUNT2uphhy/52+y0QYTlIqTTd6Rg=",
+    "./js/pdfjs-viewer.527iob0bwi.js": "sha256-Pdg9ntdNV3Ika6njJq6hENMvtKzFby0Qw+W6luH3mVE=",
+    "./js/pdfjs-viewer.js": "sha256-Pdg9ntdNV3Ika6njJq6hENMvtKzFby0Qw+W6luH3mVE=",
+    "./js/site.js": "sha256-R4FJEBSzGjEnE/C/VzDBOCz0cIQK9VqtNw326PGrhLI=",
+    "./js/site.zdp3mu520z.js": "sha256-R4FJEBSzGjEnE/C/VzDBOCz0cIQK9VqtNw326PGrhLI=",
+    "./js/speech-server.js": "sha256-WP0uqlAeSC1PXjdNdqpR44/kYhk2qzXFzD+Io8lXsqU=",
+    "./js/speech-server.khyzovvqz7.js": "sha256-WP0uqlAeSC1PXjdNdqpR44/kYhk2qzXFzD+Io8lXsqU=",
+    "./js/webcam.js": "sha256-HqdyGO9+TfkQ673vU+MF6cf4Nr8ZqA/lX0Cjs72biBU=",
+    "./js/webcam.yfq9tf6mpm.js": "sha256-HqdyGO9+TfkQ673vU+MF6cf4Nr8ZqA/lX0Cjs72biBU=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.6cfz1n2cew.js": "sha256-mkoRoV24jV+rCPWcHDR5awPx8VuzzJKN0ibhxZ9/WaM=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.js": "sha256-mkoRoV24jV+rCPWcHDR5awPx8VuzzJKN0ibhxZ9/WaM=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.493y06b0oq.js": "sha256-CDOy6cOibCWEdsRiZuaHf8dSGGJRYuBGC+mjoJimHGw=",
+    "./lib/bootstrap/dist/js/bootstrap.bundle.min.js": "sha256-CDOy6cOibCWEdsRiZuaHf8dSGGJRYuBGC+mjoJimHGw=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.js": "sha256-exiXZNJDwucXfuje3CbXPbuS6+Ery3z9sP+pgmvh8nA=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.jj8uyg4cgr.js": "sha256-QZdFT1ZNdly4rmgUBtXmXFS9BU1FTa+sPe6h794sFRQ=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.min.js": "sha256-QZdFT1ZNdly4rmgUBtXmXFS9BU1FTa+sPe6h794sFRQ=",
+    "./lib/bootstrap/dist/js/bootstrap.esm.vr1egmr9el.js": "sha256-exiXZNJDwucXfuje3CbXPbuS6+Ery3z9sP+pgmvh8nA=",
+    "./lib/formio/formio.full.min.js": "sha256-nvk2nSjxnna7d90PeS5KV37G2H2iIaeCDpIy3BXz0yU=",
+    "./lib/formio/formio.full.min.y82g3110j1.js": "sha256-nvk2nSjxnna7d90PeS5KV37G2H2iIaeCDpIy3BXz0yU=",
+    "./lib/signalr/signalr.min.cmd91453dl.js": "sha256-NO6BplPlT4BmxMHDpHEg77Wp8pkORGXBIf6hzLj3OTY=",
+    "./lib/signalr/signalr.min.js": "sha256-NO6BplPlT4BmxMHDpHEg77Wp8pkORGXBIf6hzLj3OTY="
+  }
+}</script>
+ <link rel="icon" type="image/png" href="https://app.analystassist.com/favicon.png">
+ 
+ 
+ <script src="./242_files/device-gate.6poa88pmnk.js.download"></script>
+ 
+ <script src="./242_files/inputfile-guard.u4kv0ikvmg.js.download"></script><style id="pdfjs-textlayer-styles">
+        .textLayer {
+            position: absolute !important;
+            text-align: initial;
+            inset: 0;
+            overflow: hidden !important;
+            opacity: 1 !important;
+            line-height: 1.0;
+            -webkit-text-size-adjust: none;
+            -moz-text-size-adjust: none;
+            text-size-adjust: none;
+            forced-color-adjust: none;
+            transform-origin: 0 0;
+            z-index: 2 !important;
+            caret-color: CanvasText;
+            pointer-events: auto !important;
+            user-select: text !important;
+            -webkit-user-select: text !important;
+            -moz-user-select: text !important;
+        }
+        .textLayer.highlighting {
+            touch-action: none;
+        }
+        .textLayer :is(span, br),
+        .textLayer span,
+        .textLayer > span,
+        .textLayer [role="presentation"] {
+            color: transparent !important;
+            position: absolute !important;
+            white-space: pre;
+            cursor: text !important;
+            transform-origin: 0% 0%;
+            pointer-events: auto !important;
+            user-select: text !important;
+            -webkit-user-select: text !important;
+            -moz-user-select: text !important;
+            background: transparent !important;
+            -webkit-text-fill-color: transparent !important;
+        }
+        .textLayer > :not(.markedContent),
+        .textLayer .markedContent span:not(.markedContent) {
+            z-index: 1;
+        }
+        .textLayer span.markedContent {
+            top: 0;
+            height: 0;
+        }
+        .textLayer ::selection {
+            background: rgba(0, 0, 255, 0.4) !important;
+            color: transparent !important;
+        }
+        .textLayer br::selection {
+            background: transparent;
+        }
+        .textLayer .endOfContent {
+            display: block;
+            position: absolute;
+            inset: 100% 0 0;
+            z-index: 0;
+            cursor: default;
+            user-select: none;
+        }
+        .textLayer .endOfContent.active {
+            top: 0;
+        }
+        /* Annotation layer for clickable PDF hyperlinks */
+        .annotationLayer {
+            position: absolute !important;
+            inset: 0;
+            overflow: hidden !important;
+            z-index: 3 !important;
+            pointer-events: none;
+        }
+        .annotationLayer a {
+            position: absolute;
+            pointer-events: auto;
+            cursor: pointer;
+            display: block;
+            /* Invisible by default, subtle highlight on hover */
+            background: transparent;
+            border: none;
+            text-decoration: none;
+        }
+        .annotationLayer a:hover {
+            background: rgba(255, 255, 0, 0.15);
+            outline: 1px solid rgba(0, 0, 255, 0.3);
+            border-radius: 2px;
+        }
+    </style><link rel="preconnect" href="https://cdn.jsdelivr.net/" data-aa-preconnect-jsdelivr="1" crossorigin="anonymous"><link rel="dns-prefetch" href="https://cdn.jsdelivr.net/"><link rel="preconnect" href="https://cdnjs.cloudflare.com/" data-aa-preconnect-cdnjs="1" crossorigin="anonymous"><link rel="dns-prefetch" href="https://cdnjs.cloudflare.com/"><link rel="stylesheet" href="./242_files/formio.full.min.css"><link rel="stylesheet" href="./242_files/flatpickr.min.css"><style data-aa-flatpickr="fix">.flatpickr-calendar { z-index: 99999 !important; }
+.flatpickr-calendar.open { display: block !important; visibility: visible !important; opacity: 1 !important; }
+.formio-fill-outer, .formio-fill-inner, .formio-fill-host, .formio-fill-canvas { position: relative; }
+.formio-component-datetime { position: relative; z-index: auto; }</style><style data-aa-formio-sidebar="uniform">.formio-builder .formcomponents .card-body .btn { display: block; width: 100%; max-width: 100%; margin-bottom: 4px; box-sizing: border-box; white-space: normal; text-align: left; }
+.formio-builder .formcomponents { max-height: calc(100vh - 280px); overflow-y: auto !important; overscroll-behavior: contain; }
+.formio-builder .formcomponents .card-body { max-height: 40vh; overflow-y: auto; overscroll-behavior: contain; }
+.formio-builder .drag-container { max-height: calc(100vh - 280px); overflow-y: auto !important; overflow-x: hidden !important; overscroll-behavior: contain; }
+.formio-builder .drag-container [ref="form"] { max-height: none !important; overflow-y: visible !important; overflow: visible !important; }
+.formio-builder .drag-container .builder-form { max-height: none !important; overflow-y: visible !important; overflow: visible !important; }
+.formio-builder .drag-container .formio-form { max-height: none !important; overflow-y: visible !important; overflow: visible !important; }
+.formio-builder > [ref="form"] { max-height: calc(100vh - 280px); overflow-y: auto !important; overflow-x: hidden !important; overscroll-behavior: contain; }
+.formio-builder > [ref="form"] .builder-form { max-height: none !important; overflow-y: visible !important; }
+.formio-builder > [ref="form"] .formio-form { max-height: none !important; overflow-y: visible !important; }
+.formio-editor-outer { overflow: hidden !important; }
+.formio-editor-inner { overflow: hidden !important; }
+.formio-editor-canvas { overflow: hidden !important; }
+.formio-builder input[placeholder="Search field(s)"] { display: none !important; }</style><style data-aa-content-img="limit">.formio-component-content img, .ck-content img {
+  max-width: 100%;
+  height: auto;
+  display: inline-block;
+}
+.ck-content .image-inline, .ck-content .image { max-width: 100%; }
+.ck-content .image-inline img, .ck-content .image img { width: 100%; height: auto; }
+.formio-component-content img[width], .ck-content img[width] { width: attr(width px); max-width: 100%; }
+.formio-component-content img[style*="width"], .ck-content img[style*="width"] { max-width: 100%; }</style><style data-aa-formio-table="borders">.formio-component-content table, .formio-component-htmlelement table { border-collapse: collapse; border: 1px solid #bfbfbf; width: 100%; }
+.formio-component-content table td, .formio-component-content table th, .formio-component-htmlelement table td, .formio-component-htmlelement table th { border: 1px solid #bfbfbf !important; min-width: 2em; padding: 0.4em; }
+.formio-component-content, .formio-component-htmlelement { overflow: hidden; }
+.formio-component-content img, .formio-component-htmlelement img { max-width: 100%; height: auto; }</style><style data-aa-formio-disabled="v2">.aa-clean-borders .formio-component { border-color: transparent !important; }
+.aa-clean-borders .formio-component:hover { border-color: transparent !important; }
+.formio-builder-disabled .formcomponents { pointer-events: none !important; opacity: 0.5 !important; }
+.formio-builder-disabled .component-btn-group { display: none !important; }
+.formio-builder-disabled .formio-component { cursor: default !important; pointer-events: none !important; }
+.formio-builder-disabled .formio-component:hover { border-color: transparent !important; }
+.formio-builder-disabled [draggable="true"] { -webkit-user-drag: none !important; cursor: default !important; }</style><link href="./242_files/flatpickr(1).min.css" rel="stylesheet"><script src="./242_files/flatpickr.min.js.download" type="text/javascript" defer="true" async="true" referrerpolicy="origin"></script><style data-aa-ck="fallback">.ck-toolbar{display:flex;flex-wrap:wrap;gap:4px;background:#f5f5f5;border:1px solid #ddd;padding:4px;}
+.ck-toolbar__items{display:flex;flex-wrap:wrap;}
+.ck-button{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;padding:6px;border:0;background:transparent;cursor:pointer;}
+.ck-editor__editable{min-height:140px;border:1px solid #ddd;padding:8px;}
+.ck-editor__editable_inline{overflow:auto;}
+.ck-button .ck-button__label{font-size:12px;}
+.ck-toolbar .ck-button{border-radius:4px;}
+.ck-toolbar .ck-button:hover{background:#e0e0e0;}
+.ck-editor__editable .table table,.ck-editor__editable figure.table table,.ck-content .table table,.ck-content figure.table table{border-collapse:collapse;border:1px solid #bfbfbf;width:100%;}
+.ck-editor__editable .table table td,.ck-editor__editable .table table th,.ck-editor__editable figure.table table td,.ck-editor__editable figure.table table th,.ck-content .table table td,.ck-content .table table th,.ck-content figure.table table td,.ck-content figure.table table th{border:1px solid #bfbfbf;min-width:2em;padding:0.4em;}</style></head>
+<body><div id="components-reconnect-modal" style="display:none !important"></div>
+ <!--!--><!--!--><!--!-->
+  <!--!--><div position="BottomRight" preventduplicates="true" id="mud-snackbar-container" class="mud-snackbar-location-top-right"></div>
+  <!--!--><div class="mud-popover-provider"><!--!--><!--!--></div>
+  <style>
+::-webkit-scrollbar {width: 8px;height: 8px;z-index: 1;}
+::-webkit-scrollbar-track {background: transparent;}
+::-webkit-scrollbar-thumb {background: #c4c4c4;border-radius: 1px;}
+::-webkit-scrollbar-thumb:hover {background: #a6a6a6;}
+html, body * {scrollbar-color: #c4c4c4 transparent;scrollbar-width: thin;}
+</style>
+<style>
+    .mud-chart-serie:hover {
+        filter: url(#lighten);
+    }
+
+    .mud-chart-serie-hovered 
+    {
+        filter: url(#lighten);
+    }
+</style>
+
+<style class="mud-theme-provider">
+:root{
+--mud-palette-black: rgba(39,44,52,1);
+--mud-palette-white: rgba(255,255,255,1);
+--mud-palette-primary: rgba(0,90,176,1);
+--mud-palette-primary-rgb: 0,90,176;
+--mud-palette-primary-text: rgba(255,255,255,1);
+--mud-palette-primary-darken: rgb(0,71,138);
+--mud-palette-primary-lighten: rgb(0,111,214);
+--mud-palette-primary-hover: rgba(0,90,176,0.058823529411764705);
+--mud-palette-secondary: rgba(255,64,129,1);
+--mud-palette-secondary-rgb: 255,64,129;
+--mud-palette-secondary-text: rgba(255,255,255,1);
+--mud-palette-secondary-darken: rgb(255,31,105);
+--mud-palette-secondary-lighten: rgb(255,102,153);
+--mud-palette-secondary-hover: rgba(255,64,129,0.058823529411764705);
+--mud-palette-tertiary: rgba(30,200,165,1);
+--mud-palette-tertiary-rgb: 30,200,165;
+--mud-palette-tertiary-text: rgba(255,255,255,1);
+--mud-palette-tertiary-darken: rgb(25,169,140);
+--mud-palette-tertiary-lighten: rgb(42,223,187);
+--mud-palette-tertiary-hover: rgba(30,200,165,0.058823529411764705);
+--mud-palette-info: rgba(33,150,243,1);
+--mud-palette-info-rgb: 33,150,243;
+--mud-palette-info-text: rgba(255,255,255,1);
+--mud-palette-info-darken: rgb(12,128,223);
+--mud-palette-info-lighten: rgb(71,167,245);
+--mud-palette-info-hover: rgba(33,150,243,0.058823529411764705);
+--mud-palette-success: rgba(0,200,83,1);
+--mud-palette-success-rgb: 0,200,83;
+--mud-palette-success-text: rgba(255,255,255,1);
+--mud-palette-success-darken: rgb(0,163,68);
+--mud-palette-success-lighten: rgb(0,235,98);
+--mud-palette-success-hover: rgba(0,200,83,0.058823529411764705);
+--mud-palette-warning: rgba(255,152,0,1);
+--mud-palette-warning-rgb: 255,152,0;
+--mud-palette-warning-text: rgba(255,255,255,1);
+--mud-palette-warning-darken: rgb(214,129,0);
+--mud-palette-warning-lighten: rgb(255,167,36);
+--mud-palette-warning-hover: rgba(255,152,0,0.058823529411764705);
+--mud-palette-error: rgba(244,67,54,1);
+--mud-palette-error-rgb: 244,67,54;
+--mud-palette-error-text: rgba(255,255,255,1);
+--mud-palette-error-darken: rgb(242,28,13);
+--mud-palette-error-lighten: rgb(246,96,85);
+--mud-palette-error-hover: rgba(244,67,54,0.058823529411764705);
+--mud-palette-dark: rgba(66,66,66,1);
+--mud-palette-dark-rgb: 66,66,66;
+--mud-palette-dark-text: rgba(255,255,255,1);
+--mud-palette-dark-darken: rgb(46,46,46);
+--mud-palette-dark-lighten: rgb(87,87,87);
+--mud-palette-dark-hover: rgba(66,66,66,0.058823529411764705);
+--mud-palette-text-primary: rgba(0,0,0,0.8666666666666667);
+--mud-palette-text-primary-rgb: 0,0,0;
+--mud-palette-text-secondary: rgba(0,0,0,0.5372549019607843);
+--mud-palette-text-secondary-rgb: 0,0,0;
+--mud-palette-text-disabled: rgba(0,0,0,0.3764705882352941);
+--mud-palette-text-disabled-rgb: 0,0,0;
+--mud-palette-action-default: rgba(0,0,0,0.5372549019607843);
+--mud-palette-action-default-hover: rgba(0,0,0,0.058823529411764705);
+--mud-palette-action-disabled: rgba(0,0,0,0.25882352941176473);
+--mud-palette-action-disabled-background: rgba(0,0,0,0.11764705882352941);
+--mud-palette-surface: rgba(255,255,255,1);
+--mud-palette-surface-rgb: 255,255,255;
+--mud-palette-background: rgba(255,255,255,1);
+--mud-palette-background-gray: rgba(245,245,245,1);
+--mud-palette-drawer-background: rgba(255,255,255,1);
+--mud-palette-drawer-text: rgba(66,66,66,1);
+--mud-palette-drawer-icon: rgba(97,97,97,1);
+--mud-palette-appbar-background: rgba(0,90,176,1);
+--mud-palette-appbar-text: rgba(255,255,255,1);
+--mud-palette-lines-default: rgba(0,0,0,0.11764705882352941);
+--mud-palette-lines-inputs: rgba(189,189,189,1);
+--mud-palette-table-lines: rgba(224,224,224,1);
+--mud-palette-table-striped: rgba(0,0,0,0.0196078431372549);
+--mud-palette-table-hover: rgba(0,0,0,0.0392156862745098);
+--mud-palette-divider: rgba(224,224,224,1);
+--mud-palette-divider-rgb: 224,224,224;
+--mud-palette-divider-light: rgba(0,0,0,0.8);
+--mud-palette-skeleton: rgba(0,0,0,0.10980392156862745);
+--mud-palette-gray-default: #9E9E9E;
+--mud-palette-gray-light: #BDBDBD;
+--mud-palette-gray-lighter: #E0E0E0;
+--mud-palette-gray-dark: #757575;
+--mud-palette-gray-darker: #616161;
+--mud-palette-overlay-dark: rgba(33,33,33,0.4980392156862745);
+--mud-palette-overlay-light: rgba(255,255,255,0.4980392156862745);
+--mud-palette-border-opacity: 1;
+--mud-ripple-color: var(--mud-palette-text-primary);
+--mud-ripple-opacity: 0.1;
+--mud-ripple-opacity-secondary: 0.2;
+--mud-elevation-0: none;
+--mud-elevation-1: 0px 2px 1px -1px rgba(0,0,0,0.2),0px 1px 1px 0px rgba(0,0,0,0.14),0px 1px 3px 0px rgba(0,0,0,0.12);
+--mud-elevation-2: 0px 3px 1px -2px rgba(0,0,0,0.2),0px 2px 2px 0px rgba(0,0,0,0.14),0px 1px 5px 0px rgba(0,0,0,0.12);
+--mud-elevation-3: 0px 3px 3px -2px rgba(0,0,0,0.2),0px 3px 4px 0px rgba(0,0,0,0.14),0px 1px 8px 0px rgba(0,0,0,0.12);
+--mud-elevation-4: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);
+--mud-elevation-5: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 5px 8px 0px rgba(0,0,0,0.14),0px 1px 14px 0px rgba(0,0,0,0.12);
+--mud-elevation-6: 0px 3px 5px -1px rgba(0,0,0,0.2),0px 6px 10px 0px rgba(0,0,0,0.14),0px 1px 18px 0px rgba(0,0,0,0.12);
+--mud-elevation-7: 0px 4px 5px -2px rgba(0,0,0,0.2),0px 7px 10px 1px rgba(0,0,0,0.14),0px 2px 16px 1px rgba(0,0,0,0.12);
+--mud-elevation-8: 0px 5px 5px -3px rgba(0,0,0,0.2),0px 8px 10px 1px rgba(0,0,0,0.14),0px 3px 14px 2px rgba(0,0,0,0.12);
+--mud-elevation-9: 0px 5px 6px -3px rgba(0,0,0,0.2),0px 9px 12px 1px rgba(0,0,0,0.14),0px 3px 16px 2px rgba(0,0,0,0.12);
+--mud-elevation-10: 0px 6px 6px -3px rgba(0,0,0,0.2),0px 10px 14px 1px rgba(0,0,0,0.14),0px 4px 18px 3px rgba(0,0,0,0.12);
+--mud-elevation-11: 0px 6px 7px -4px rgba(0,0,0,0.2),0px 11px 15px 1px rgba(0,0,0,0.14),0px 4px 20px 3px rgba(0,0,0,0.12);
+--mud-elevation-12: 0px 7px 8px -4px rgba(0,0,0,0.2),0px 12px 17px 2px rgba(0,0,0,0.14),0px 5px 22px 4px rgba(0,0,0,0.12);
+--mud-elevation-13: 0px 7px 8px -4px rgba(0,0,0,0.2),0px 13px 19px 2px rgba(0,0,0,0.14),0px 5px 24px 4px rgba(0,0,0,0.12);
+--mud-elevation-14: 0px 7px 9px -4px rgba(0,0,0,0.2),0px 14px 21px 2px rgba(0,0,0,0.14),0px 5px 26px 4px rgba(0,0,0,0.12);
+--mud-elevation-15: 0px 8px 9px -5px rgba(0,0,0,0.2),0px 15px 22px 2px rgba(0,0,0,0.14),0px 6px 28px 5px rgba(0,0,0,0.12);
+--mud-elevation-16: 0px 8px 10px -5px rgba(0,0,0,0.2),0px 16px 24px 2px rgba(0,0,0,0.14),0px 6px 30px 5px rgba(0,0,0,0.12);
+--mud-elevation-17: 0px 8px 11px -5px rgba(0,0,0,0.2),0px 17px 26px 2px rgba(0,0,0,0.14),0px 6px 32px 5px rgba(0,0,0,0.12);
+--mud-elevation-18: 0px 9px 11px -5px rgba(0,0,0,0.2),0px 18px 28px 2px rgba(0,0,0,0.14),0px 7px 34px 6px rgba(0,0,0,0.12);
+--mud-elevation-19: 0px 9px 12px -6px rgba(0,0,0,0.2),0px 19px 29px 2px rgba(0,0,0,0.14),0px 7px 36px 6px rgba(0,0,0,0.12);
+--mud-elevation-20: 0px 10px 13px -6px rgba(0,0,0,0.2),0px 20px 31px 3px rgba(0,0,0,0.14),0px 8px 38px 7px rgba(0,0,0,0.12);
+--mud-elevation-21: 0px 10px 13px -6px rgba(0,0,0,0.2),0px 21px 33px 3px rgba(0,0,0,0.14),0px 8px 40px 7px rgba(0,0,0,0.12);
+--mud-elevation-22: 0px 10px 14px -6px rgba(0,0,0,0.2),0px 22px 35px 3px rgba(0,0,0,0.14),0px 8px 42px 7px rgba(0,0,0,0.12);
+--mud-elevation-23: 0px 11px 14px -7px rgba(0,0,0,0.2),0px 23px 36px 3px rgba(0,0,0,0.14),0px 9px 44px 8px rgba(0,0,0,0.12);
+--mud-elevation-24: 0px 11px 15px -7px rgba(0,0,0,0.2),0px 24px 38px 3px rgba(0,0,0,0.14),0px 9px 46px 8px rgba(0,0,0,0.12);
+--mud-elevation-25: 0 5px 5px -3px rgba(0,0,0,.06), 0 8px 10px 1px rgba(0,0,0,.042), 0 3px 14px 2px rgba(0,0,0,.036);
+--mud-default-borderradius: 4px;
+--mud-drawer-width-left: 240px;
+--mud-drawer-width-right: 240px;
+--mud-drawer-width-mini-left: 56px;
+--mud-drawer-width-mini-right: 56px;
+--mud-appbar-height: 64px;
+--mud-typography-default-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-default-size: .875rem;
+--mud-typography-default-weight: 400;
+--mud-typography-default-lineheight: 1.43;
+--mud-typography-default-letterspacing: .01071em;
+--mud-typography-default-text-transform: none;
+--mud-typography-h1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h1-size: 6rem;
+--mud-typography-h1-weight: 300;
+--mud-typography-h1-lineheight: 1.167;
+--mud-typography-h1-letterspacing: -.01562em;
+--mud-typography-h1-text-transform: none;
+--mud-typography-h2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h2-size: 3.75rem;
+--mud-typography-h2-weight: 300;
+--mud-typography-h2-lineheight: 1.2;
+--mud-typography-h2-letterspacing: -.00833em;
+--mud-typography-h2-text-transform: none;
+--mud-typography-h3-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h3-size: 3rem;
+--mud-typography-h3-weight: 400;
+--mud-typography-h3-lineheight: 1.167;
+--mud-typography-h3-letterspacing: 0;
+--mud-typography-h3-text-transform: none;
+--mud-typography-h4-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h4-size: 2.125rem;
+--mud-typography-h4-weight: 400;
+--mud-typography-h4-lineheight: 1.235;
+--mud-typography-h4-letterspacing: .00735em;
+--mud-typography-h4-text-transform: none;
+--mud-typography-h5-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h5-size: 1.5rem;
+--mud-typography-h5-weight: 400;
+--mud-typography-h5-lineheight: 1.334;
+--mud-typography-h5-letterspacing: 0;
+--mud-typography-h5-text-transform: none;
+--mud-typography-h6-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-h6-size: 1.25rem;
+--mud-typography-h6-weight: 500;
+--mud-typography-h6-lineheight: 1.6;
+--mud-typography-h6-letterspacing: .0075em;
+--mud-typography-h6-text-transform: none;
+--mud-typography-subtitle1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-subtitle1-size: 1rem;
+--mud-typography-subtitle1-weight: 400;
+--mud-typography-subtitle1-lineheight: 1.75;
+--mud-typography-subtitle1-letterspacing: .00938em;
+--mud-typography-subtitle1-text-transform: none;
+--mud-typography-subtitle2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-subtitle2-size: .875rem;
+--mud-typography-subtitle2-weight: 500;
+--mud-typography-subtitle2-lineheight: 1.57;
+--mud-typography-subtitle2-letterspacing: .00714em;
+--mud-typography-subtitle2-text-transform: none;
+--mud-typography-body1-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-body1-size: 1rem;
+--mud-typography-body1-weight: 400;
+--mud-typography-body1-lineheight: 1.5;
+--mud-typography-body1-letterspacing: .00938em;
+--mud-typography-body1-text-transform: none;
+--mud-typography-body2-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-body2-size: .875rem;
+--mud-typography-body2-weight: 400;
+--mud-typography-body2-lineheight: 1.43;
+--mud-typography-body2-letterspacing: .01071em;
+--mud-typography-body2-text-transform: none;
+--mud-typography-button-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-button-size: .875rem;
+--mud-typography-button-weight: 500;
+--mud-typography-button-lineheight: 1.75;
+--mud-typography-button-letterspacing: .02857em;
+--mud-typography-button-text-transform: uppercase;
+--mud-typography-caption-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-caption-size: .75rem;
+--mud-typography-caption-weight: 400;
+--mud-typography-caption-lineheight: 1.66;
+--mud-typography-caption-letterspacing: .03333em;
+--mud-typography-caption-text-transform: none;
+--mud-typography-overline-family: Roboto, Helvetica, Arial, sans-serif;
+--mud-typography-overline-size: .75rem;
+--mud-typography-overline-weight: 400;
+--mud-typography-overline-lineheight: 2.66;
+--mud-typography-overline-letterspacing: .08333em;
+--mud-typography-overline-text-transform: none;
+--mud-zindex-drawer: 1100;
+--mud-zindex-appbar: 1300;
+--mud-zindex-dialog: 1400;
+--mud-zindex-popover: 1200;
+--mud-zindex-snackbar: 1500;
+--mud-zindex-tooltip: 1600;
+--mud-native-html-color-scheme: light;
+}
+</style>
+
+
+<style>
+    .logo-corner {
+        position: fixed;
+        top: 10px;
+        left: 18px;
+        z-index: 1300;
+        height: auto;
+        width: 200px;
+    }
+
+    .main-content-padding {
+        padding-top: 90px !important; /* space under the logo */
+    }
+
+    /* Mobile responsive styles: prevent overlaying logo on top of content */
+    @media (max-width: 768px) {
+        .logo-corner {
+            position: static; /* allow logo to flow above content */
+            width: 140px;
+            margin: 8px 12px; /* small margin when in flow */
+            top: auto;
+            left: auto;
+            z-index: 1; /* below dialogs */
+        }
+
+        .main-content-padding {
+            padding-top: 0 !important; /* no extra padding needed when logo is in flow */
+        }
+    }
+
+    @media (max-width: 480px) {
+        .logo-corner {
+            position: static; /* ensure it never overlays on very small screens */
+            width: 100px;
+            margin: 6px 8px;
+            top: auto;
+            left: auto;
+            z-index: 1;
+        }
+
+        .main-content-padding {
+            padding-top: 0 !important;
+        }
+    }
+</style>
+
+<div class="mud-layout" style=""><img src="./242_files/logo.png" alt="Logo" class="logo-corner"><div class="mud-main-content main-content-padding pa-0"><!--!--><!--!--><!--!--><!--!-->
+
+<!--!--><style>
+ :root {
+ --header-height-desktop:90px;
+ --header-height-tablet:70px;
+ --header-height-mobile:60px;
+ }
+
+ .form-preview-container {
+ display: flex;
+ justify-content: center;
+ align-items: flex-start;
+ height: calc(100vh - var(--header-height-desktop));
+ width:100%;
+ margin:0;
+ padding:20px;
+ box-sizing: border-box;
+ overflow: hidden;
+ }
+
+ .form-preview-inner {
+ width:100%;
+ max-width:1000px; /* Fixed width to match Form.io designer edit panel */
+ height:100%;
+ display: flex;
+ flex-direction: column;
+ overflow: hidden;
+ }
+
+ .form-editor-wrapper {
+ flex:1;
+ min-height:0;
+ overflow: hidden;
+ position: relative;
+ padding:0;
+ display: flex;
+ flex-direction: column;
+ }
+
+ /* Tablet */
+ @media (max-width:768px) {
+ .form-preview-container {
+ height: calc(100vh - var(--header-height-tablet));
+ padding:16px;
+ }
+ .form-preview-inner {
+ max-width:90%;
+ }
+ .form-editor-wrapper { padding-left:28px; padding-right:28px; }
+ }
+
+ /* Mobile */
+ @media (max-width:480px) {
+ .form-preview-container {
+ height: calc(100vh - var(--header-height-mobile));
+ padding:12px;
+ }
+ .form-preview-inner {
+ max-width:100%;
+ }
+ .form-editor-wrapper { padding-left:20px; padding-right:20px; }
+}
+</style><div class="form-preview-container"><div class="form-preview-inner"><div class="form-editor-wrapper"><!--!--><!--!--><style>
+ .formio-fill-outer {
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+ width: 100%;
+ overflow: visible;
+ position: relative;
+ z-index: 1;
+ }
+
+ .formio-fill-inner {
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+ overflow: visible;
+ position: relative;
+ }
+
+ .formio-fill-host {
+ display: flex;
+ flex-direction: column;
+ height: 100%;
+ overflow: visible;
+ position: relative;
+ }
+
+ .formio-fill-canvas {
+ flex: 1;
+ overflow-y: auto;
+ overflow-x: hidden;
+ min-height: 0;
+ padding: 0 20px;
+ box-sizing: border-box;
+ position: relative;
+ }
+
+ .formio-fill-actions {
+ flex-shrink: 0;
+ padding: 16px 20px;
+ display: flex;
+ gap: 12px;
+ justify-content: flex-start;
+ background: #f5f5f5;
+ border-top: 1px solid #e0e0e0;
+ margin-top: 16px;
+ box-sizing: border-box;
+ }
+</style>
+
+<div class="formio-fill-outer"><div class="formio-fill-inner"><div class="formio-fill-host"><div id="formio-form-268a34ba8a2d4951b359f20ddcd694b3" class="formio-fill-canvas"><div ref="component" class="formio-component formio-component-form  formio-component-label-hidden" id="e0kyzt5">
+  
+  
+
+
+
+<div novalidate="" ref="webform" class="formio-form"><div ref="component" class="formio-component formio-component-content formio-component-content" id="eehanbo">
+  
+  <div ref="html" class="formio-component-htmlelement"><h2 style="text-align:center;"><strong>New Client/Patient Intake &amp; Consent Form</strong></h2><p>&nbsp;</p><p>Please fill in the form below and press submit when you have finished. You can request deletion of your personal data at any time.</p></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer" id="e9d3jin">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="row formio-component formio-component-columns formio-component-columns  formio-component-label-hidden" id="eaqo7i">
+  
+  
+
+
+
+
+<div ref="column-eaqo7i" class="col-md-6
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  <div ref="component" class="form-group has-feedback formio-component formio-component-textfield formio-component-clientField_firstName client-record-field" id="ecn2cig">
+  
+  
+  <label id="l-ecn2cig-clientField_firstName" for="ecn2cig-clientField_firstName" class="col-form-label" ref="label">
+  First Name
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+  
+  
+    <input aria-required="false" aria-labelledby="l-ecn2cig-clientField_firstName" id="ecn2cig-clientField_firstName" value="" spellcheck="true" lang="en" class="form-control" type="text" name="data[clientField_firstName]" ref="input" aria-invalid="false">
+    
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+
+</div>
+
+<div ref="column-eaqo7i" class="col-md-6
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  <div ref="component" class="form-group has-feedback formio-component formio-component-textfield formio-component-clientField_lastName client-record-field required" id="e9xdvlv">
+  
+  
+  <label id="l-e9xdvlv-clientField_lastName" for="e9xdvlv-clientField_lastName" class="col-form-label  field-required" ref="label">
+  Last Name
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+  
+  
+    <input aria-required="true" aria-labelledby="l-e9xdvlv-clientField_lastName" id="e9xdvlv-clientField_lastName" value="" spellcheck="true" lang="en" class="form-control" type="text" name="data[clientField_lastName]" ref="input" aria-invalid="false">
+    
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+
+</div>
+
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="row formio-component formio-component-columns formio-component-columns2  formio-component-label-hidden" id="e6rbh1">
+  
+  
+
+
+
+
+<div ref="column-e6rbh1" class="col-md-12
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  <div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer1" id="erfxge">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="form-group has-feedback formio-component formio-component-textarea formio-component-clientField_address client-record-field" id="euaae0o">
+  
+  
+  <label id="l-euaae0o-clientField_address" for="euaae0o-clientField_address" class="col-form-label" ref="label">
+  Address
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+  
+  
+    <textarea aria-required="false" aria-labelledby="l-euaae0o-clientField_address" id="euaae0o-clientField_address" rows="3" spellcheck="true" lang="en" class="form-control" type="text" name="data[clientField_address]" ref="input" aria-invalid="false"></textarea>
+    
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer2" id="ez28w4">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="form-group has-feedback formio-component formio-component-textfield formio-component-clientField_telNo client-record-field" id="e4gajqy">
+  
+  
+  <label id="l-e4gajqy-clientField_telNo" for="e4gajqy-clientField_telNo" class="col-form-label" ref="label">
+  Tel No
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+  
+  
+    <input aria-required="false" aria-labelledby="l-e4gajqy-clientField_telNo" id="e4gajqy-clientField_telNo" value="" spellcheck="true" lang="en" class="form-control" type="text" name="data[clientField_telNo]" ref="input" aria-invalid="false">
+    
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer4" id="eycfz1i">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer3  formio-component-label-hidden" id="ethb075">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height:20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="row formio-component formio-component-columns formio-component-columns4  formio-component-label-hidden" id="ej2dfl">
+  
+  
+
+
+
+
+<div ref="column-ej2dfl" class="col-md-6
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  <div ref="component" class="form-group has-feedback formio-component formio-component-datetime formio-component-clientField_dob client-record-field" id="eo4dft9">
+  
+  
+  <label id="l-eo4dft9-clientField_dob" for="eo4dft9-clientField_dob" class="col-form-label" ref="label">
+  Date of Birth
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+<div class="input-group">
+  
+  
+  
+    <input aria-required="false" aria-labelledby="l-eo4dft9-clientField_dob" id="eo4dft9-clientField_dob" value="" lang="en" class="form-control flatpickr-input" type="hidden" name="data[clientField_dob]" ref="input" aria-invalid="false"><input class="form-control form-control input" placeholder="" tabindex="0" type="text">
+    
+
+
+
+<span ref="liveRegion" class="sr-only" id="eo4dft9-liveRegion" aria-live="assertive"></span>
+
+
+  <div ref="suffix" class="input-group-append">
+    <span class="input-group-text">
+      
+        <i style="" class="fa fa-calendar" ref="icon"></i>
+      
+    </span>
+  </div>
+
+
+  </div>
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+
+</div>
+
+<div ref="column-ej2dfl" class="col-md-6
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  <div ref="component" class="form-group has-feedback formio-component formio-component-select formio-component-clientField_gender client-record-field" id="evy59zd">
+  
+  
+  <label id="l-evy59zd-clientField_gender" for="evy59zd-clientField_gender" class="col-form-label" ref="label">
+  Gender
+  
+  
+</label>
+
+
+
+
+
+<div class="choices form-group formio-choices" data-type="select-one" dir="ltr" tabindex="-1" role="combobox" aria-autocomplete="list" aria-haspopup="true" aria-expanded="false"><div class="form-control ui fluid selection dropdown" tabindex="0" aria-invalid="false"><select aria-required="false" id="evy59zd-clientField_gender" lang="en" class="form-control choices__input" type="text" name="data[clientField_gender]" ref="selectContainer" dir="ltr" hidden="" tabindex="-1" data-choice="active"></select><div class="choices__list choices__list--single"></div></div><div class="choices__list choices__list--dropdown" aria-expanded="false"><input type="text" name="search_terms" class="choices__input choices__input--cloned" autocomplete="off" autocapitalize="off" spellcheck="false" role="textbox" aria-autocomplete="list" aria-label="false" placeholder="Type to search"><div class="choices__list" role="listbox"><div id="choices--evy59zd-clientField_gender-item-choice-1" class="choices__item choices__item--choice choices__item--selectable is-highlighted" role="option" data-choice="" data-id="1" data-value="Male" data-select-text="" data-choice-selectable="" aria-selected="true"><span>Male</span></div><div id="choices--evy59zd-clientField_gender-item-choice-2" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="2" data-value="Female" data-select-text="" data-choice-selectable=""><span>Female</span></div><div id="choices--evy59zd-clientField_gender-item-choice-3" class="choices__item choices__item--choice choices__item--selectable" role="option" data-choice="" data-id="3" data-value="Unspecified" data-select-text="" data-choice-selectable=""><span>Unspecified</span></div></div></div></div>
+<input aria-label="autocomplete" tabindex="-1" ref="autocompleteInput" class="formio-select-autocomplete-input" type="text">
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+
+</div>
+
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer9  formio-component-label-hidden" id="e0pdxod">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height:20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="form-group has-feedback formio-component formio-component-textarea formio-component-clientField_specialRequirements client-record-field" id="evrl4ql">
+  
+  
+  <label id="l-evrl4ql-clientField_specialRequirements" for="evrl4ql-clientField_specialRequirements" class="col-form-label" ref="label">
+  Any special requirements?
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+  
+  
+    <textarea aria-required="false" aria-labelledby="l-evrl4ql-clientField_specialRequirements" id="evrl4ql-clientField_specialRequirements" rows="3" spellcheck="true" lang="en" class="form-control" type="text" name="data[clientField_specialRequirements]" ref="input" aria-invalid="false"></textarea>
+    
+
+
+
+
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer5" id="emuoos9">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer10" id="e1yf8w">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height:20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-content formio-component-content1" id="eo1bha">
+  
+  <div ref="html" class="formio-component-htmlelement"><h3><strong>Declaration</strong></h3><p><br>"I fully understand the procedure I am about to undergo for Live &amp; Dry Blood Analysis and give my consent for the practitioner to extract a few drops of blood from my finger tip. I accept that the practitioner is not a medical doctor and is not able to diagnose any disease or disease condition. If I have any symptoms of a medical nature I have already consulted or will consult my doctor. I am aware that this treatment does not replace any medical advice already given by my doctor.</p><p>It is my responsibility to inform the practitioner of any health issues I may have, whether I am taking any medications, and whether I have any infectious diseases that can be transmitted through the blood such as HIV, Hepatitus, e.t.c. All the information that I will provide is accurate and to the best of my knowledge.</p><p>I am happy for my personal health information to be stored securely in the Microsoft cloud, and never shared with any third party. I understand that I can ask for my personal data to be deleted at any time."</p></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer6" id="ejqw55i">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="form-group has-feedback formio-component formio-component-signature formio-component-signature  required signature-pad" id="et34lfc">
+  
+  
+  <label id="l-et34lfc-signature" for="et34lfc-signature" class="col-form-label  field-required" ref="label">
+  Signature
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+  
+  
+    <input aria-required="true" aria-labelledby="l-et34lfc-signature" id="et34lfc-signature" value="" lang="en" class="form-control" type="hidden" name="data[signature]" ref="input" aria-invalid="false">
+    
+
+
+
+
+
+
+
+<div ref="padBody" tabindex="0" style="width: 100%; height: 150px; padding: 0px; margin: 0px; max-width: 100%;" class="signature-pad-body">
+  <a ref="refresh" class="btn btn-sm btn-light signature-pad-refresh">
+    <i class="fa fa-refresh"></i>
+  </a>
+  <canvas ref="canvas" height="150" style="display: inherit; touch-action: none; user-select: none; max-width: 950px; max-height: 150px;" class="signature-pad-canvas" width="950"></canvas>
+  
+  <span class="form-control-feedback text-danger">
+    <i class="fa fa-asterisk"></i>
+  </span>
+  
+  <img ref="signatureImage" style="width: 100%; display: none;" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASwAAACWCAYAAABkW7XSAAAF4UlEQVR4AezUSW4bMRAFUMH3v2nWXifeyIhhDT2RrOEFCZLI3WTV+8L/+Pz889cfBr4DvgMZvgMfN78IECCQREBhJQnKmAQI3G4Kq9G3wKoEsgsorOwJmp9AIwGF1ShsqxLILqCwsidofgKPBIp+prCKBmstAhUFFFbFVO1EoKiAwioarLUIVBRQWI9S9RkBAiEFFFbIWAxFgMAjAYX1SMVnBAiEFFBYIWMx1DwBN2USUFiZ0jIrgeYCCqv5F8D6BDIJKKxMaZmVQHOBk4XVXM/6BAhMFVBYU7ldRoDAGQGFdUbPuwQITBVQWFO5U19meALLBRTW8ggMQIDAVgGFtVXKcwQILBdQWMsjMACBeAJRJ1JYUZMxFwECvwQU1i8SHxAgEFVAYUVNxlwECPwSUFi/SM5/4AQCBMYIKKwxrk4lQGCAgMIagOpIAgTGCCisMa5O7SJgz6kCCmsqt8sIEDgjoLDO6HmXAIGpAgprKrfLCBA4I7C2sM5M7l0CBNoJKKx2kVuYQF4BhZU3O5MTaCegsNpFvmph9xI4L6Cwzhs6gQCBSQIKaxK0awgQOC+gsM4bOoEAgZ8Cw/6nsIbROpgAgasFFNbVos4jQGCYgMIaRutgAgSuFlBYV4ueP88JBAg8EVBYT2B8TIBAPAGFFS8TExEg8ERAYT2B8TGBGQLu2CegsPZ5eZoAgYUCCmshvqsJENgnoLD2eXmaAIGFAqkLa6GbqwkQWCCgsBagu5IAgWMCCuuYm7cIEFggoLAWoLvygIBXCHwJKKwvBL8JEMghoLBy5GRKAgS+BBTWF4LfBAhEEng+i8J6buMnBAgEE1BYwQIxDgECzwUU1nMbPyFAIJiAwgoWyPlxnECgroDCqputzQiUE1BY5SK1EIG6AgqrbrY2qy/QbkOF1S5yCxPIK6Cw8mZncgLtBBRWu8gtTCCvQOfCypuayQk0FVBYTYO3NoGMAgorY2pmJtBUQGE1Db7b2vatIaCwauRoCwItBBRWi5gtSaCGgMKqkaMtCLQQ2FRYLSQsSYBAeAGFFT4iAxIgcBdQWHcJfxMgEF5AYYWPaPKAriMQWEBhBQ7HaAQI/BRQWD89/I8AgcACCitwOEYjMFYg3+kKK19mJibQVkBhtY3e4gTyCSisfJmZmEBbAYV1OHovEiAwW0BhzRZ3HwEChwUU1mE6LxIgMFtAYc0Wd19GATMHEVBYQYIwBgEC7wUU1nsjTxAgEERAYQUJwhgECLwXmFFY76fwBAECBDYIKKwNSB4hQCCGgMKKkYMpCBDYIKCwNiB5ZLuAJwmMFFBYI3WdTYDApQIK61JOhxEgMFJAYY3UdTaBygILdlNYC9BdSYDAMQGFdczNWwQILBBQWAvQXUmAwDEBhXXM7fxbTiBAYLeAwtpN5gUCBFYJKKxV8u4lQGC3gMLaTeYFAnsFPH+VgMK6StI5BAgMF1BYw4ldQIDAVQIK6ypJ5xAgMFwgQWENN3ABAQJJBBRWkqCMSYDA7aawfAsIEEgjoLDSRNViUEsSeCmgsF7y+CEBApEEFFakNMxCgMBLAYX1kscPCRAYJXDkXIV1RM07BAgsEVBYS9hdSoDAEQGFdUTNOwQILBFQWEvYz1/qBAIdBRRWx9TtTCCpgMJKGpyxCXQUUFgdU7dzLgHTfgsorG8K/yBAILqAwoqekPkIEPgWUFjfFP5BgEB0gfqFFT0B8xEgsFlAYW2m8iABAqsFFNbqBNxPgMBmAYW1mcqD8QVMWF1AYVVP2H4ECgkorEJhWoVAdQGFVT1h+xEoJPBfYRXayioECJQUUFglY7UUgZoCCqtmrrYiUFJAYZWM9e1SHiCQUkBhpYzN0AR6CiisnrnbmkBKAYWVMjZDE9guUOlJhVUpTbsQKC6gsIoHbD0ClQQUVqU07UKguIDCehOwHxMgEEdAYcXJwiQECLwRUFhvgPyYAIE4AgorThYmWS3g/vACCit8RAYkQOAuoLDuEv4mQCC8gMIKH5EBCRC4C/wDAAD///KjZo8AAAAGSURBVAMAakR92fD0NN4AAAAASUVORK5CYII=">
+</div>
+
+  <div class="signature-pad-footer">
+    Sign above
+  </div>
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer7" id="egll4s">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="form-group has-feedback formio-component formio-component-checkbox formio-component-iAmHappyToReceiveMarketingInformationByEmail" id="en8jgse">
+  
+  
+
+
+
+<div class="form-check checkbox">
+  <label class="form-check-label">
+    <input aria-required="false" value="false" lang="en" class="form-check-input" type="checkbox" name="data[iAmHappyToReceiveMarketingInformationByEmail]" ref="input" aria-invalid="false">
+    <span>I am happy to receive content relating to Live &amp; Dry Blood Analysis by email and occasional promotional emails relating to nutrition and health. I understand that can unsubscribe at any time.</span>
+    
+    
+  </label>
+  
+</div>
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="formio-component formio-component-htmlelement formio-component-spacer8" id="eon8xn">
+  
+  <div ref="html" class="formio-component-htmlelement formio-spacer"><div style="height: 20px;"></div></div>
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+<div ref="component" class="row formio-component formio-component-columns formio-component-columns3  formio-component-label-hidden" id="ezqdxj">
+  
+  
+
+
+
+
+<div ref="column-ezqdxj" class="col-md-4
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  <div ref="component" class="form-group has-feedback formio-component formio-component-datetime formio-component-dateTime  required" id="eqxn8vl">
+  
+  
+  <label id="l-eqxn8vl-dateTime" for="eqxn8vl-dateTime" class="col-form-label  field-required" ref="label">
+  Date
+  
+  
+</label>
+
+
+
+
+
+<div ref="element">
+          
+<div class="input-group">
+  
+  
+  
+    <input aria-required="true" aria-labelledby="l-eqxn8vl-dateTime" id="eqxn8vl-dateTime" value="" lang="en" class="form-control flatpickr-input" type="hidden" name="data[dateTime]" ref="input" aria-invalid="false"><input class="form-control form-control input" placeholder="" tabindex="0" type="text">
+    
+
+
+
+<span ref="liveRegion" class="sr-only" id="eqxn8vl-liveRegion" aria-live="assertive"></span>
+
+
+  <div ref="suffix" class="input-group-append">
+    <span class="input-group-text">
+      
+        <i style="" class="fa fa-calendar" ref="icon"></i>
+      
+    </span>
+  </div>
+
+
+  </div>
+
+
+
+        </div>
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+
+</div>
+
+<div ref="column-ezqdxj" class="col-md-4
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  
+
+</div>
+
+<div ref="column-ezqdxj" class="col-md-4
+    col-md-offset-
+    col-md-push-
+    col-md-pull-">
+  
+
+</div>
+
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+
+</div>
+
+<div ref="column-e6rbh1" class="col-md-0
+    col-md-offset-0
+    col-md-push-0
+    col-md-pull-0">
+  
+
+</div>
+
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+
+</div>
+
+
+
+
+
+  <div class="formio-errors invalid-feedback" ref="messageContainer"></div>
+  
+</div>
+</div><div class="formio-fill-actions"><!--!--><!--!--><button type="button" class="mud-button-root mud-button mud-button-filled mud-button-filled-primary mud-button-filled-size-medium mud-ripple" _bl_711115f5-5733-4da7-94ef-8201b387a04a=""><span class="mud-button-label"><!--!--><span>Submit</span></span></button><!--!-->
+    <!--!--><!--!--><button type="button" class="mud-button-root mud-button mud-button-outlined mud-button-outlined-default mud-button-outlined-size-medium mud-ripple" _bl_95ede173-0f75-4abd-8872-d40912b00901=""><span class="mud-button-label">Cancel</span></button></div></div></div></div></div></div></div></div></div>
+
+<div id="blazor-error-ui" data-nosnippet="">
+    An unhandled error has occurred.
+    <a href="https://app.analystassist.com/" class="reload">Reload</a>
+    <span class="dismiss">??</span></div>
+                <blazor-focus-on-navigate selector="h1"></blazor-focus-on-navigate>
+   <script src="./242_files/blazor.web.js.download" autostart="false"></script>
+   <script src="./242_files/blazor-reconnect.kcw6v7f4c6.js.download"></script>
+  
+   <script src="./242_files/MudBlazor.min.8dleymzaev.js.download"></script>
+  
+  <script src="./242_files/signalr.min.cmd91453dl.js.download"></script>
+    <script>
+     // Disable Blazor's default circuit reconnection to prevent
+     // "Interop methods are already registered for renderer 1" errors.
+     // blazor-reconnect.js handles disconnect UX (forced logout for HIPAA security).
+     Blazor.start({
+      circuit: {
+       reconnectionOptions: {
+        maxRetries: 0
+       }
+      }
+     });
+    </script>
+ <script src="./242_files/syncfusion-blazor.min.ojvxcju6f1.js.download"></script>
+ 
+ <script src="./242_files/pdf.min.mjs" type="module"></script>
+ <script src="./242_files/pdfjs-viewer.527iob0bwi.js.download" type="module"></script>
+ <script src="./242_files/formio.full.min.y82g3110j1.js.download"></script>
+ <script src="./242_files/jsbrowserpackageraw"></script>
+ <script src="./242_files/site.zdp3mu520z.js.download"></script>
+ <script src="./242_files/fieldtags.foa88pec0b.js.download"></script>
+ <script src="./242_files/editor-helpers.l9u3xqpnt1.js.download"></script>
+ <script src="./242_files/webcam.yfq9tf6mpm.js.download"></script>
+ <script src="./242_files/app.6e2fk2ae1o.js.download"></script>
+ <script src="./242_files/speech-server.khyzovvqz7.js.download"></script>
+ <sfscriptmanager></sfscriptmanager><div class="flatpickr-calendar animate" tabindex="-1" style="z-index: 99999; display: none;"><div class="flatpickr-months"><span class="flatpickr-prev-month"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 17 17"><g></g><path d="M5.207 8.471l7.146 7.147-0.707 0.707-7.853-7.854 7.854-7.853 0.707 0.707-7.147 7.146z"></path></svg></span><div class="flatpickr-month"><div class="flatpickr-current-month"><select class="flatpickr-monthDropdown-months" aria-label="Month" tabindex="-1"><option class="flatpickr-monthDropdown-month" value="0" tabindex="-1">January</option><option class="flatpickr-monthDropdown-month" value="1" tabindex="-1">February</option></select><div class="numInputWrapper"><input class="numInput cur-year" type="number" tabindex="-1" aria-label="Year" max="2026"><span class="arrowUp"></span><span class="arrowDown"></span></div></div></div><span class="flatpickr-next-month flatpickr-disabled"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 17 17"><g></g><path d="M13.207 8.472l-7.854 7.854-0.707-0.707 7.146-7.146-7.146-7.148 0.707-0.707 7.854 7.854z"></path></svg></span></div><div class="flatpickr-innerContainer"><div class="flatpickr-rContainer"><div class="flatpickr-weekdays"><div class="flatpickr-weekdaycontainer">
+      <span class="flatpickr-weekday">
+        Sun</span><span class="flatpickr-weekday">Mon</span><span class="flatpickr-weekday">Tue</span><span class="flatpickr-weekday">Wed</span><span class="flatpickr-weekday">Thu</span><span class="flatpickr-weekday">Fri</span><span class="flatpickr-weekday">Sat
+      </span>
+      </div></div><div class="flatpickr-days" tabindex="-1"><div class="dayContainer"><span class="flatpickr-day" aria-label="February 1, 2026" tabindex="-1">1</span><span class="flatpickr-day" aria-label="February 2, 2026" tabindex="-1">2</span><span class="flatpickr-day" aria-label="February 3, 2026" tabindex="-1">3</span><span class="flatpickr-day" aria-label="February 4, 2026" tabindex="-1">4</span><span class="flatpickr-day" aria-label="February 5, 2026" tabindex="-1">5</span><span class="flatpickr-day" aria-label="February 6, 2026" tabindex="-1">6</span><span class="flatpickr-day" aria-label="February 7, 2026" tabindex="-1">7</span><span class="flatpickr-day" aria-label="February 8, 2026" tabindex="-1">8</span><span class="flatpickr-day" aria-label="February 9, 2026" tabindex="-1">9</span><span class="flatpickr-day" aria-label="February 10, 2026" tabindex="-1">10</span><span class="flatpickr-day" aria-label="February 11, 2026" tabindex="-1">11</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 12, 2026">12</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 13, 2026">13</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 14, 2026">14</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 15, 2026">15</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 16, 2026">16</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 17, 2026">17</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 18, 2026">18</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 19, 2026">19</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 20, 2026">20</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 21, 2026">21</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 22, 2026">22</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 23, 2026">23</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 24, 2026">24</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 25, 2026">25</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 26, 2026">26</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 27, 2026">27</span><span class="flatpickr-day flatpickr-disabled" aria-label="February 28, 2026">28</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 1, 2026">1</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 2, 2026">2</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 3, 2026">3</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 4, 2026">4</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 5, 2026">5</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 6, 2026">6</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 7, 2026">7</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 8, 2026">8</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 9, 2026">9</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 10, 2026">10</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 11, 2026">11</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 12, 2026">12</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 13, 2026">13</span><span class="flatpickr-day nextMonthDay flatpickr-disabled" aria-label="March 14, 2026">14</span></div></div></div></div></div><div class="flatpickr-calendar animate" tabindex="-1" style="z-index: 99999; display: none;"><div class="flatpickr-months"><span class="flatpickr-prev-month"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 17 17"><g></g><path d="M5.207 8.471l7.146 7.147-0.707 0.707-7.853-7.854 7.854-7.853 0.707 0.707-7.147 7.146z"></path></svg></span><div class="flatpickr-month"><div class="flatpickr-current-month"><select class="flatpickr-monthDropdown-months" aria-label="Month" tabindex="-1"><option class="flatpickr-monthDropdown-month" value="0" tabindex="-1">January</option><option class="flatpickr-monthDropdown-month" value="1" tabindex="-1">February</option><option class="flatpickr-monthDropdown-month" value="2" tabindex="-1">March</option><option class="flatpickr-monthDropdown-month" value="3" tabindex="-1">April</option><option class="flatpickr-monthDropdown-month" value="4" tabindex="-1">May</option><option class="flatpickr-monthDropdown-month" value="5" tabindex="-1">June</option><option class="flatpickr-monthDropdown-month" value="6" tabindex="-1">July</option><option class="flatpickr-monthDropdown-month" value="7" tabindex="-1">August</option><option class="flatpickr-monthDropdown-month" value="8" tabindex="-1">September</option><option class="flatpickr-monthDropdown-month" value="9" tabindex="-1">October</option><option class="flatpickr-monthDropdown-month" value="10" tabindex="-1">November</option><option class="flatpickr-monthDropdown-month" value="11" tabindex="-1">December</option></select><div class="numInputWrapper"><input class="numInput cur-year" type="number" tabindex="-1" aria-label="Year"><span class="arrowUp"></span><span class="arrowDown"></span></div></div></div><span class="flatpickr-next-month"><svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 17 17"><g></g><path d="M13.207 8.472l-7.854 7.854-0.707-0.707 7.146-7.146-7.146-7.148 0.707-0.707 7.854 7.854z"></path></svg></span></div><div class="flatpickr-innerContainer"><div class="flatpickr-rContainer"><div class="flatpickr-weekdays"><div class="flatpickr-weekdaycontainer">
+      <span class="flatpickr-weekday">
+        Sun</span><span class="flatpickr-weekday">Mon</span><span class="flatpickr-weekday">Tue</span><span class="flatpickr-weekday">Wed</span><span class="flatpickr-weekday">Thu</span><span class="flatpickr-weekday">Fri</span><span class="flatpickr-weekday">Sat
+      </span>
+      </div></div><div class="flatpickr-days" tabindex="-1"><div class="dayContainer"><span class="flatpickr-day prevMonthDay" aria-label="March 29, 2026" tabindex="-1">29</span><span class="flatpickr-day prevMonthDay" aria-label="March 30, 2026" tabindex="-1">30</span><span class="flatpickr-day prevMonthDay" aria-label="March 31, 2026" tabindex="-1">31</span><span class="flatpickr-day today" aria-label="April 1, 2026" aria-current="date" tabindex="-1">1</span><span class="flatpickr-day" aria-label="April 2, 2026" tabindex="-1">2</span><span class="flatpickr-day" aria-label="April 3, 2026" tabindex="-1">3</span><span class="flatpickr-day" aria-label="April 4, 2026" tabindex="-1">4</span><span class="flatpickr-day" aria-label="April 5, 2026" tabindex="-1">5</span><span class="flatpickr-day" aria-label="April 6, 2026" tabindex="-1">6</span><span class="flatpickr-day" aria-label="April 7, 2026" tabindex="-1">7</span><span class="flatpickr-day" aria-label="April 8, 2026" tabindex="-1">8</span><span class="flatpickr-day" aria-label="April 9, 2026" tabindex="-1">9</span><span class="flatpickr-day" aria-label="April 10, 2026" tabindex="-1">10</span><span class="flatpickr-day" aria-label="April 11, 2026" tabindex="-1">11</span><span class="flatpickr-day" aria-label="April 12, 2026" tabindex="-1">12</span><span class="flatpickr-day" aria-label="April 13, 2026" tabindex="-1">13</span><span class="flatpickr-day" aria-label="April 14, 2026" tabindex="-1">14</span><span class="flatpickr-day" aria-label="April 15, 2026" tabindex="-1">15</span><span class="flatpickr-day" aria-label="April 16, 2026" tabindex="-1">16</span><span class="flatpickr-day" aria-label="April 17, 2026" tabindex="-1">17</span><span class="flatpickr-day" aria-label="April 18, 2026" tabindex="-1">18</span><span class="flatpickr-day" aria-label="April 19, 2026" tabindex="-1">19</span><span class="flatpickr-day" aria-label="April 20, 2026" tabindex="-1">20</span><span class="flatpickr-day" aria-label="April 21, 2026" tabindex="-1">21</span><span class="flatpickr-day" aria-label="April 22, 2026" tabindex="-1">22</span><span class="flatpickr-day" aria-label="April 23, 2026" tabindex="-1">23</span><span class="flatpickr-day" aria-label="April 24, 2026" tabindex="-1">24</span><span class="flatpickr-day" aria-label="April 25, 2026" tabindex="-1">25</span><span class="flatpickr-day" aria-label="April 26, 2026" tabindex="-1">26</span><span class="flatpickr-day" aria-label="April 27, 2026" tabindex="-1">27</span><span class="flatpickr-day" aria-label="April 28, 2026" tabindex="-1">28</span><span class="flatpickr-day" aria-label="April 29, 2026" tabindex="-1">29</span><span class="flatpickr-day" aria-label="April 30, 2026" tabindex="-1">30</span><span class="flatpickr-day nextMonthDay" aria-label="May 1, 2026" tabindex="-1">1</span><span class="flatpickr-day nextMonthDay" aria-label="May 2, 2026" tabindex="-1">2</span><span class="flatpickr-day nextMonthDay" aria-label="May 3, 2026" tabindex="-1">3</span><span class="flatpickr-day nextMonthDay" aria-label="May 4, 2026" tabindex="-1">4</span><span class="flatpickr-day nextMonthDay" aria-label="May 5, 2026" tabindex="-1">5</span><span class="flatpickr-day nextMonthDay" aria-label="May 6, 2026" tabindex="-1">6</span><span class="flatpickr-day nextMonthDay" aria-label="May 7, 2026" tabindex="-1">7</span><span class="flatpickr-day nextMonthDay" aria-label="May 8, 2026" tabindex="-1">8</span><span class="flatpickr-day nextMonthDay" aria-label="May 9, 2026" tabindex="-1">9</span></div></div></div></div></div></body></html>
